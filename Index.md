@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Add Digits](./add-digits) - *Easy*
 - [Palindrome Number](./palindrome-number) - *Easy*
 
 - [Add Two Integers](./add-two-integers) - *Easy*
