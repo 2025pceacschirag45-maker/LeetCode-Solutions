@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Reverse Integer](./reverse-integer) - *Medium*
 - [Add Digits](./add-digits) - *Easy*
 - [Palindrome Number](./palindrome-number) - *Easy*
 
