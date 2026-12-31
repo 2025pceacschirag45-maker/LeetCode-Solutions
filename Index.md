@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Fibonacci Number](./fibonacci-number) - *Easy*
 - [Ugly Number](./ugly-number) - *Easy*
 - [Perfect Number](./perfect-number) - *Easy*
 - [Number of Common Factors](./number-of-common-factors) - *Easy*
