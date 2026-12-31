@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Ugly Number](./ugly-number) - *Easy*
 - [Perfect Number](./perfect-number) - *Easy*
 - [Number of Common Factors](./number-of-common-factors) - *Easy*
 - [Find Greatest Common Divisor of Array](./find-greatest-common-divisor-of-array) - *Easy*
