@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [First Bad Version](./first-bad-version) - *Easy*
 - [Power of Two](./power-of-two) - *Easy*
 - [Fibonacci Number](./fibonacci-number) - *Easy*
 - [Ugly Number](./ugly-number) - *Easy*
